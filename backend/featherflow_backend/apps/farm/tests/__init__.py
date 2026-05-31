@@ -1,0 +1,1 @@
+"""Farm app tests initialization"""
